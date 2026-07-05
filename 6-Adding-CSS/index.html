@@ -4,44 +4,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Understanding HTML Links & CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            margin: 0;
+        }
+
+        nav {
+            padding: 5px;
+        p {
+            font-size: 18px;
+            background-color: #f3f3f3;
+            padding: 12px;
+            border-left: 4px solid #1e90ff;
+            line-height: 1.6;
+        }
+        .content {
+            color: #444;
+        }
+        #first-para {
+            color: #b22222;
+            background-color: #f8d7da;
+        }
+
+        .content {
+            color: #444;
+        }
+
+        #first-para {
+            color: #8b2c2c !important;
+        }
+
+        h1 {
+            font-size: 2rem;
+        }
+
+        h2 {
+            font-size: 1.5em;
+        }
+
+        main {
+            width: 100%;
+        }
+
+        .relative {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+
+        div {
+            width: 60vw;
+        }
+
+        header {
+            height: 8vh;
+        }
+
+        nav {
+            width: 100%;
+        }
+    </style>
 </head>
+
 <body>
+
     <header>
         <nav>
-            <a href="#">Home</a> | 
-            <a href="#">About Us</a> | 
-            <a href="#">Privacy Policy</a>
+            <!-- Inline CSS -->
+            <span style="font-weight:bold;">
+                <a href="#">Home</a> |
+                <a href="#">About Us</a> |
+                <a href="#">Privacy Policy</a>
+            </span>
         </nav>
     </header>
-    
+
     <main>
+
         <h1>Understanding HTML Links</h1>
 
-        <p >
-            Hyperlinks are the backbone of the web. They allow users to navigate between pages seamlessly. Below, we explore the two main types of links: 
-            <span>Absolute</span> and 
-            <strong>Relative</strong>.
+        <p id="first-para" class="content">
+            Hyperlinks are the backbone of the web. They allow users to navigate between pages seamlessly. Below, we explore the two main types of links:
+            <strong>Absolute</strong> and <strong>Relative</strong>.
         </p>
 
         <h2>1. Absolute Linking</h2>
 
-        <p>Absolute links point to a specific, full URL on the internet. They must include the protocol (like https://) and the domain name. These are typically used to link to external websites.</p>
+        <p class="content">
+            Absolute links point to a specific, full URL on the internet. They must include the protocol (like https://) and the domain name. These are typically used to link to external websites.
+        </p>
 
-        <p><strong>Example:</strong> Learn more about web development by visiting the <a href="https://en.wikipedia.org/wiki/HTTP" target="_blank">Wikipedia page for HTTP</a>.</p>
-        
+        <p class="content">
+            <strong>Example:</strong>
+            Learn more about web development by visiting the
+            <a href="https://en.wikipedia.org/wiki/HTTP" target="_blank">
+                Wikipedia page for HTTP
+            </a>.
+        </p>
+
         <h2>2. Relative Linking</h2>
 
-        <p>
+        <p class="content relative">
             Relative links point to a file relative to the current file's location on the same server. They do not include the protocol or domain name. These are ideal for linking pages within your own website because if you change your domain name, the links won't break.
         </p>
 
         <div>
             <strong>Examples:</strong>
             <ul>
-                <li> Read our <a href="#">About Us</a> page to meet the team.</li>
-                <li> Check out our <a href="#">Privacy Policy</a> to see how we handle data.</li>
+                <li>Read our <a href="#">About Us</a> page to meet the team.</li>
+                <li>Check out our <a href="#">Privacy Policy</a> to see how we handle data.</li>
             </ul>
         </div>
+
     </main>
+
 </body>
 </html>

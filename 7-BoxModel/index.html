@@ -4,43 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Understanding HTML Links & CSS</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="#">Home</a> | 
-            <a href="#">About Us</a> | 
+
+<header>
+    <nav>
+        <span style="font-weight: bold;">
+            <a href="#">Home</a> |
+            <a href="#">About Us</a> |
             <a href="#">Privacy Policy</a>
-        </nav>
-    </header>
+        </span>
+    </nav>
+</header>
 
-    <main>
-        <h1>Understanding HTML Links</h1>
-        <p >
-            Hyperlinks are the backbone of the web. They allow users to navigate between pages seamlessly. Below, we explore the two main types of links: 
-            <span>Absolute</span> and 
-            <strong>Relative</strong>.
-        </p>
+<main>
 
-        <h2>1. Absolute Linking</h2>
+    <h1>Understanding HTML Links</h1>
 
-        <p>Absolute links point to a specific, full URL on the internet. They must include the protocol (like https://) and the domain name. These are typically used to link to external websites.</p>
+    <p id="first-para" class="content">
+        Hyperlinks are the backbone of the web. They allow users to navigate between pages seamlessly. Below, we explore the two main types of links:
+        <strong>Absolute</strong> and <strong>Relative</strong>.
+    </p>
 
-        <p><strong>Example:</strong> Learn more about web development by visiting the <a href="https://en.wikipedia.org/wiki/HTTP" target="_blank">Wikipedia page for HTTP</a>.</p>
-        
-        <h2>2. Relative Linking</h2>
+    <h2>1. Absolute Linking</h2>
 
-        <p>
-            Relative links point to a file relative to the current file's location on the same server. They do not include the protocol or domain name. These are ideal for linking pages within your own website because if you change your domain name, the links won't break.
-        </p>
+    <p class="content">
+        Absolute links point to a specific, full URL on the internet. They must include the protocol (like https://) and the domain name. These are typically used to link to external websites.
+    </p>
 
-        <div>
-            <strong>Examples:</strong>
-            <ul>
-                <li> Read our <a href="#">About Us</a> page to meet the team.</li>
-                <li> Check out our <a href="#">Privacy Policy</a> to see how we handle data.</li>
-            </ul>
-        </div>
-    </main>
+    <p class="content">
+        <strong>Example:</strong>
+        Learn more about web development by visiting the
+        <a href="https://en.wikipedia.org/wiki/HTTP" target="_blank">Wikipedia page for HTTP</a>.
+    </p>
+
+    <h2>2. Relative Linking</h2>
+
+    <p class="content relative">
+        Relative links point to a file relative to the current file's location on the same server. They do not include the protocol or domain name. These are ideal for linking pages within your own website because if you change your domain name, the links won't break.
+    </p>
+
+    <div>
+        <strong>Examples:</strong>
+        <ul>
+            <li>Read our <a href="#">About Us</a> page to meet the team.</li>
+            <li>Check out our <a href="#">Privacy Policy</a> to see how we handle data.</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <strong>Content Box</strong><br>
+        This uses <b>content-box</b>.
+    </div>
+
+    <div class="border-box">
+        <strong>Border Box</strong><br>
+        This uses <b>border-box</b>.
+    </div>
+
+</main>
+
 </body>
 </html>
